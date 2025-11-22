@@ -1,0 +1,351 @@
+[
+  {
+    "nome": "Python",
+    "descricao": "O Python é uma linguagem ótima",
+    "ano": 1991,
+    "link": "https://pt.wikipedia.org/wiki/Python"
+  },
+  {
+    "nome": "Javascript",
+    "descricao": "O Js é a linguagem da galera",
+    "ano": 1995,
+    "link": "https://pt.wikipedia.org/wiki/JavaScript"
+  },
+  {
+    "nome": "CSS",
+    "descricao": "O CSS é um mecanismo para adicionar estilos (cores, fontes, espaçamento, etc.)",
+    "ano": 1996,
+    "link": "https://pt.wikipedia.org/wiki/Cascading_Style_Sheets"
+  },
+  {
+    "nome": "Java",
+    "descricao": "Java é uma linguagem de programação orientada a objetos desenvolvida na década de 90.",
+    "ano": 1995,
+    "link": "https://pt.wikipedia.org/wiki/Java_(linguagem_de_programação)"
+  },
+  {
+    "nome": "C++",
+    "descricao": "C++ é uma linguagem de programação compilada multi-paradigma e de uso geral.",
+    "ano": 1983,
+    "link": "https://pt.wikipedia.org/wiki/C%2B%2B"
+  },
+  {
+    "nome": "C#",
+    "descricao": "C# é uma linguagem de programação, multiparadigma, de tipagem forte, desenvolvida pela Microsoft.",
+    "ano": 2000,
+    "link": "https://pt.wikipedia.org/wiki/C_Sharp"
+  },
+  {
+    "nome": "PHP",
+    "descricao": "PHP é uma linguagem interpretada livre, usada originalmente para o desenvolvimento de aplicações web.",
+    "ano": 1994,
+    "link": "https://pt.wikipedia.org/wiki/PHP"
+  },
+  {
+    "nome": "Go",
+    "descricao": "Go é uma linguagem de programação criada pela Google e lançada em código livre em novembro de 2009.",
+    "ano": 2009,
+    "link": "https://pt.wikipedia.org/wiki/Go_(linguagem_de_programação)"
+  },
+  {
+    "nome": "React",
+    "descricao": "Uma biblioteca JavaScript para construir interfaces de usuário baseadas em componentes declarativos.",
+    "ano": 2013,
+    "link": "https://reactjs.org/",
+    "tags": [
+      "biblioteca",
+      "frontend",
+      "UI",
+      "componentes"
+    ]
+  },
+  {
+    "nome": "Axum",
+    "descricao": "Um framework web focado em ergonomia e modularidade, construído sobre a biblioteca Tokio em Rust.",
+    "ano": 2021,
+    "link": "https://github.com/tokio-rs/axum",
+    "tags": [
+      "framework web",
+      "Rust",
+      "backend",
+      "assíncrono"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna, estaticamente tipada, projetada para interoperar totalmente com Java e Android.",
+    "ano": 2011,
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "JVM",
+      "Android",
+      "moderna"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, conhecido por sua flexibilidade e escalabilidade.",
+    "ano": 2009,
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "NoSQL",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de código aberto para provisionamento e gerenciamento de infraestrutura usando HCL (HashiCorp Configuration Language).",
+    "ano": 2014,
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "DevOps",
+      "IaC",
+      "infraestrutura",
+      "nuvem"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Sistema de orquestração de contêineres open source para automatizar implantação, dimensionamento e gerenciamento de aplicações.",
+    "ano": 2014,
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "DevOps",
+      "orquestração",
+      "contêineres",
+      "cloud native"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída de alto desempenho, usada para pipelines de dados em tempo real.",
+    "ano": 2011,
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming",
+      "mensageria",
+      "big data",
+      "distribuído"
+    ]
+  },
+  {
+    "nome": "Git",
+    "descricao": "Sistema de controle de versão distribuído amplamente utilizado para rastrear mudanças no código-fonte durante o desenvolvimento.",
+    "ano": 2005,
+    "link": "https://git-scm.com/",
+    "tags": [
+      "ferramenta",
+      "controle de versão",
+      "colaboração",
+      "SCM"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo para construir interfaces de usuário, conhecido por sua simplicidade e curva de aprendizado suave.",
+    "ano": 2014,
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "reatividade",
+      "SPA"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de banco de dados objeto-relacional poderoso, de código aberto, conhecido por sua robustez e conformidade com padrões SQL.",
+    "ano": 1996,
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "SQL",
+      "open source",
+      "objeto-relacional"
+    ]
+  },
+  {
+    "nome": "Flutter",
+    "descricao": "Kit de desenvolvimento de UI do Google para a criação de aplicações nativas compiladas para mobile, web e desktop a partir de uma única base de código.",
+    "ano": 2017,
+    "link": "https://flutter.dev/",
+    "tags": [
+      "framework",
+      "mobile",
+      "multiplataforma",
+      "Dart",
+      "UI"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação focada em segurança, concorrência e desempenho, ideal para sistemas operacionais e servidores.",
+    "ano": 2010,
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "segurança de memória",
+      "alto desempenho"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Ambiente de execução (runtime) para executar código JavaScript fora do navegador, usado para construir servidores escaláveis.",
+    "ano": 2009,
+    "link": "https://nodejs.org/",
+    "tags": [
+      "runtime",
+      "backend",
+      "assíncrono",
+      "servidor"
+    ]
+  },
+  {
+    "nome": "Express",
+    "descricao": "Framework web minimalista e flexível para Node.js, amplamente utilizado para construir APIs e aplicações web.",
+    "ano": 2010,
+    "link": "https://expressjs.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "Node.js",
+      "API"
+    ]
+  },
+  {
+    "nome": "RabbitMQ",
+    "descricao": "Um popular message broker (corretor de mensagens) de código aberto que implementa o Advanced Message Queuing Protocol (AMQP).",
+    "ano": 2007,
+    "link": "https://www.rabbitmq.com/",
+    "tags": [
+      "mensageria",
+      "broker",
+      "fila",
+      "distribuído"
+    ]
+  },
+  {
+    "nome": "Apollo",
+    "descricao": "Conjunto de ferramentas e serviços para gerenciar e consumir dados GraphQL de forma eficiente no frontend e backend.",
+    "ano": 2016,
+    "link": "https://www.apollographql.com/",
+    "tags": [
+      "GraphQL",
+      "data layer",
+      "servidor",
+      "cliente"
+    ]
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Superset de JavaScript que adiciona tipagem estática opcional, melhorando a escalabilidade e manutenção do código.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "linguagem",
+      "tipagem estática",
+      "compilador",
+      "frontend"
+    ]
+  },
+  {
+    "nome": "Elixir",
+    "descricao": "Linguagem de programação dinâmica e funcional que roda na máquina virtual Erlang (BEAM), excelente para sistemas distribuídos e tolerantes a falhas.",
+    "ano": 2012,
+    "link": "https://elixir-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "funcional",
+      "BEAM",
+      "concorrência"
+    ]
+  },
+  {
+    "nome": "Elasticsearch",
+    "descricao": "Motor de busca e análise distribuído, baseado em Lucene, usado para logs, métricas e pesquisa em tempo real.",
+    "ano": 2010,
+    "link": "https://www.elastic.co/",
+    "tags": [
+      "banco de dados",
+      "busca",
+      "análise de dados",
+      "NoSQL"
+    ]
+  },
+  {
+    "nome": "Cypress",
+    "descricao": "Ferramenta de teste de ponta a ponta (E2E) para aplicações web modernas, focada na velocidade e confiabilidade.",
+    "ano": 2017,
+    "link": "https://www.cypress.io/",
+    "tags": [
+      "teste",
+      "E2E",
+      "frontend",
+      "automação"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless que permite executar código em resposta a eventos sem provisionar ou gerenciar servidores.",
+    "ano": 2014,
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "cloud computing",
+      "serverless",
+      "FaaS",
+      "AWS"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação poderosa e intuitiva criada pela Apple para desenvolvimento de apps para iOS, macOS e outros sistemas.",
+    "ano": 2014,
+    "link": "https://www.swift.org/",
+    "tags": [
+      "linguagem de programação",
+      "Apple",
+      "iOS",
+      "nativo"
+    ]
+  },
+  {
+    "nome": "Prisma",
+    "descricao": "Um ORM de nova geração que utiliza um schema definido para acesso a banco de dados, oferecendo segurança de tipo.",
+    "ano": 2016,
+    "link": "https://www.prisma.io/",
+    "tags": [
+      "ORM",
+      "banco de dados",
+      "ferramenta",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Armazenamento de estrutura de dados em memória (in-memory) de código aberto, usado como cache, broker de mensagens e banco de dados.",
+    "ano": 2009,
+    "link": "https://redis.io/",
+    "tags": [
+      "cache",
+      "banco de dados",
+      "in-memory",
+      "mensageria"
+    ]
+  },
+  {
+    "nome": "Tauri",
+    "descricao": "Framework para construir binários multi-plataforma menores e mais rápidos usando tecnologias web e o backend Rust.",
+    "ano": 2020,
+    "link": "https://tauri.app/",
+    "tags": [
+      "framework",
+      "desktop",
+      "multiplataforma",
+      "Rust"
+    ]
+  }
+]
